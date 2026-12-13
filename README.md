@@ -1,5 +1,7 @@
 # Calculator
 
+![Calculator screenshot](screenshot.png)
+
 A simple calculator made with Python. It has two versions.
 
 ## Versions
@@ -27,3 +29,4 @@ py pink_calculator.py
 ## Made by
 
 Imane
+
