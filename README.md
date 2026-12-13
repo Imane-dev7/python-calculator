@@ -1,6 +1,6 @@
 # Calculator
 
-![Calculator screenshot](screenshot.png)
+<img src="screenshot.png" alt="Calculator screenshot" width="300">
 
 A simple calculator made with Python. It has two versions.
 
